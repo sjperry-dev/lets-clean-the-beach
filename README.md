@@ -1,6 +1,10 @@
 # Let's Clean the Beach
 
-We built Let's Clean the Beach in Unity for the Meta Quest 3 at RMIT. I worked on the ambient sound, music, effects, scoring and online leaderboard. I shared the gameplay work with the team. Other members also handled the art, animation, menus and interactions, including the leaderboard artwork.
+[Watch the team's gameplay demo on YouTube · 3:06](https://youtu.be/ivRz4Eo246c)
+
+We built a mixed reality game for the Meta Quest 3 at RMIT. You collect rubbish and treasure on a beach while the clock counts down. I worked on the scoring, online leaderboard, ambient sound, music and effects in Unity and C#. We shared the gameplay work. My teammates also made the models, animations, menus and leaderboard artwork.
+
+The video shows the team build. This repository covers my part of it. The Unity project and assets are private.
 
 ## Fixing the negative score flicker
 
@@ -16,4 +20,4 @@ That works for a long name. Entering `Sam` would throw an exception before the s
 
 I'd check for a blank name first and only shorten names that need it. I'd also check that the player can retry without losing their score.
 
-This is a write-up of my part of the game. The Unity project and assets are private, and the name fix hasn't been applied to the team build.
+The short-name fix hasn't been applied to the team build.
